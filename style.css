@@ -1,0 +1,44 @@
+body {
+    background-color: beige;
+}
+
+.movie-card {
+    width: 25%;
+    background-color: brown;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    border: 5px solid blue;
+    border-radius: 10px;
+}
+
+.movie-card img {
+    width: 80%;
+}
+
+.movie-card h2 {
+    color:rgb(255, 255, 255);
+    font-size: 32px;
+}
+
+.movie-card h3 {
+    color:rgb(255, 255, 255);
+    font-size: 22px;
+}
+
+.movie-card p {
+    color:rgb(255, 255, 255);
+    font-size: 18px;
+}
+
+.movie-card a {
+    background-color: blueviolet;
+    padding: 5px;
+    border-radius: 5px;
+    color:rgb(255, 255, 255)
+}
+
+.movie-select {
+    display: flex;
+    flex-wrap: wrap;
+}
